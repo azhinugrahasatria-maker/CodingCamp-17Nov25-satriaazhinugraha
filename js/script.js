@@ -1,7 +1,7 @@
 welcomeMessage() ;
 
 function welcomeMessage() {
-    let userName = prompt("please enter name:");
+    let userName = prompt("please enter Name:");
 
     if (userName ==='' || userName === null) {
         userName = "Guest";
